@@ -1,7 +1,7 @@
 import * as exec from "@actions/exec"
 
-import * as log from "./log"
-import * as input from "./input"
+import * as log from "./log.js"
+import * as input from "./input.js"
 
 export async function getRestartedPods(
   wls: string[],

@@ -1,7 +1,7 @@
 import * as core from "@actions/core"
 import * as exec from "@actions/exec"
 
-import * as log from "./log"
+import * as log from "./log.js"
 
 export async function monitorRollouts(
   wls: string[],

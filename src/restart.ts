@@ -1,6 +1,6 @@
-import * as log from "./log"
-import {sleep} from "./timeout"
-import * as kubectl from "./kubectl"
+import * as log from "./log.js"
+import {sleep} from "./timeout.js"
+import * as kubectl from "./kubectl.js"
 
 export async function checkRestarts(
   wls: string[],

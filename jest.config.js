@@ -3,7 +3,7 @@
 
   ref: https://jestjs.io/docs/en/configuration
 */
-module.exports = {
+export default {
   clearMocks: true,
   moduleFileExtensions: ["js", "ts"],
   testEnvironment: "node",

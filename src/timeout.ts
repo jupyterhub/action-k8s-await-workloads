@@ -1,4 +1,4 @@
-import * as log from "./log"
+import * as log from "./log.js"
 
 export async function monitorTimeout(s: number): Promise<void> {
   return new Promise(async () => {
