@@ -9,7 +9,7 @@
     - @actions/exec: https://github.com/actions/toolkit/tree/main/packages/exec
 */
 
-import * as core from "@actions/core"
+const core = require("@actions/core")
 
 import * as log from "./log"
 import * as input from "./input"

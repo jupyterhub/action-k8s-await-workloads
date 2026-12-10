@@ -1,5 +1,5 @@
-import * as core from "@actions/core"
-import * as exec from "@actions/exec"
+const core = require("@actions/core")
+const exec = require("@actions/exec")
 
 import * as log from "./log"
 

@@ -1,4 +1,4 @@
-import * as core from "@actions/core"
+const core = require("@actions/core")
 
 const colorGreen = "32"
 const colorRed = "31"
