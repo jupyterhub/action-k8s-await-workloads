@@ -36,7 +36,7 @@ jobs:
 
   local-action:
     name: Test ${{ matrix.job-name }}
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
 
     strategy:
       fail-fast: false
@@ -92,7 +92,7 @@ jobs:
       # https://github.com/actions/setup-node
       - uses: actions/setup-node@v6
         with:
-          node-version: "20"
+          node-version: "24"
 
       - name: Package to ./dist for test
         run: |
