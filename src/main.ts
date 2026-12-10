@@ -9,14 +9,14 @@
     - @actions/exec: https://github.com/actions/toolkit/tree/main/packages/exec
 */
 
-const core = require("@actions/core")
+import * as core from "@actions/core"
 
-import * as log from "./log"
-import * as input from "./input"
-import * as kubectl from "./kubectl"
-import * as rollout from "./rollout"
-import * as restart from "./restart"
-import * as timeout from "./timeout"
+import * as log from "./log.js"
+import * as input from "./input.js"
+import * as kubectl from "./kubectl.js"
+import * as rollout from "./rollout.js"
+import * as restart from "./restart.js"
+import * as timeout from "./timeout.js"
 
 export async function run(): Promise<void> {
   try {

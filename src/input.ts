@@ -1,6 +1,6 @@
-const core = require("@actions/core")
+import * as core from "@actions/core"
 
-import * as log from "./log"
+import * as log from "./log.js"
 
 /*
   parses and validates action integer input

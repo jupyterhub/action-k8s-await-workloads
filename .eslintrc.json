@@ -15,7 +15,6 @@
   },
   "plugins": ["@typescript-eslint", "jest"],
   "rules": {
-    "@typescript-eslint/no-var-requires": "warn",
     "no-async-promise-executor": "warn",
     "prefer-const": "warn",
     "no-constant-condition": "warn"
